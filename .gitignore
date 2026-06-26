@@ -1,0 +1,14 @@
+# compiled binaries
+*.o
+test_voxelizer
+test_voxelizer_real
+test_voxelizer_real_relaxed
+test_voxelizer_profile
+test_voxelizer_profile_relaxed
+test_bench_compare
+
+# snapshot point clouds (duplicated in lidar_voxelization/test/data/)
+snapshots/**/*.bin
+
+# editor
+*~
